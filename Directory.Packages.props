@@ -4,17 +4,17 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- AWS SDKs -->
-    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.1" />
-    <PackageVersion Include="AWSSDK.CloudWatchLogs" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.Core" Version="4.1.0.1" />
-    <PackageVersion Include="AWSSDK.ECR" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.ECS" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.S3" Version="4.1.0" />
-    <PackageVersion Include="AWSSDK.SecurityToken" Version="4.1.0" />
+    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.1.2" />
+    <PackageVersion Include="AWSSDK.CloudWatchLogs" Version="4.1.0.2" />
+    <PackageVersion Include="AWSSDK.Core" Version="4.1.1.2" />
+    <PackageVersion Include="AWSSDK.ECR" Version="4.1.2" />
+    <PackageVersion Include="AWSSDK.ECS" Version="4.1.1.1" />
+    <PackageVersion Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.3" />
+    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.1" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.1.2" />
+    <PackageVersion Include="AWSSDK.SecurityToken" Version="4.1.1.1" />
     <!-- Azure SDKs - Aspire & Provisioning -->
-    <PackageVersion Include="Aspire.Hosting.Azure.AppService" Version="13.6.5" />
+    <PackageVersion Include="Aspire.Hosting.Azure.AppService" Version="17.0.0" />
     <PackageVersion Include="Azure.Provisioning.AppService" Version="1.4.0-beta.2" />
     <PackageVersion Include="Azure.Provisioning.ApplicationInsights" Version="1.2.0-beta.1" />
     <PackageVersion Include="Azure.Provisioning.EventHubs" Version="1.1.0" />
@@ -43,7 +43,7 @@
     <PackageVersion Include="Azure.ResourceManager.Consumption" Version="1.1.0" />
     <PackageVersion Include="Azure.ResourceManager.ContainerInstance" Version="1.4.0" />
     <PackageVersion Include="Azure.ResourceManager.ContainerRegistry" Version="1.5.0-beta.2" />
-    <PackageVersion Include="Azure.ResourceManager.ContainerService" Version="1.9.0" />
+    <PackageVersion Include="Azure.ResourceManager.ContainerService" Version="1.10.0" />
     <PackageVersion Include="Azure.ResourceManager.CosmosDBForPostgreSql" Version="1.1.0-beta.3" />
     <PackageVersion Include="Azure.ResourceManager.CostManagement" Version="1.0.3" />
     <PackageVersion Include="Azure.ResourceManager.Dns" Version="1.2.0-beta.3" />
@@ -67,16 +67,16 @@
     <!-- Azure SDKs - Security & Storage -->
     <PackageVersion Include="Azure.Security.KeyVault.Certificates" Version="4.10.0" />
     <PackageVersion Include="Azure.Security.KeyVault.Secrets" Version="4.12.0" />
-    <PackageVersion Include="Azure.Storage.Blobs" Version="12.30.1" />
-    <PackageVersion Include="Azure.Storage.Blobs.Batch" Version="12.27.1" />
+    <PackageVersion Include="Azure.Storage.Blobs" Version="12.30.2" />
+    <PackageVersion Include="Azure.Storage.Blobs.Batch" Version="12.27.2" />
     <PackageVersion Include="Azure.Storage.Blobs.ChangeFeed" Version="12.0.0-preview.61" />
-    <PackageVersion Include="Azure.Storage.Common" Version="12.29.0" />
+    <PackageVersion Include="Azure.Storage.Common" Version="12.29.1" />
     <PackageVersion Include="Azure.Storage.DataMovement" Version="12.3.0" />
     <PackageVersion Include="Azure.Storage.DataMovement.Blobs" Version="12.3.0" />
     <PackageVersion Include="Azure.Storage.DataMovement.Files.Shares" Version="12.3.0" />
-    <PackageVersion Include="Azure.Storage.Files.DataLake" Version="12.28.0" />
-    <PackageVersion Include="Azure.Storage.Files.Shares" Version="12.28.0" />
-    <PackageVersion Include="Azure.Storage.Queues" Version="12.28.1" />
+    <PackageVersion Include="Azure.Storage.Files.DataLake" Version="12.28.1" />
+    <PackageVersion Include="Azure.Storage.Files.Shares" Version="12.28.1" />
+    <PackageVersion Include="Azure.Storage.Queues" Version="12.28.2" />
     <!-- Development & Testing -->
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
     <!-- Document Processing -->
@@ -92,13 +92,13 @@
     <!-- Trading -->
     <PackageVersion Include="Alpaca.Markets" Version="8.0.1" />
     <!-- Database Drivers -->
-    <PackageVersion Include="Dapper" Version="2.1.89" />
+    <PackageVersion Include="Dapper" Version="2.1.100" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.2" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.0" />
     <PackageVersion Include="MongoDB.Analyzer" Version="2.0.0" />
-    <PackageVersion Include="MongoDB.Driver" Version="3.14.0" />
+    <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
     <PackageVersion Include="MySqlConnector" Version="3.0.0" />
-    <PackageVersion Include="Npgsql" Version="10.0.3" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
     <PackageVersion Include="StackExchange.Redis" Version="3.4.35" />
     <!-- Email & Communication -->
     <PackageVersion Include="MailKit" Version="5.0.0" />
@@ -128,7 +128,7 @@
     <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
     <!-- MSBuild (loaded at runtime via MSBuildLocator, not from NuGet) -->
     <PackageVersion Include="Microsoft.Build" Version="18.11.0" />
     <PackageVersion Include="Microsoft.Build.Framework" Version="18.11.0" />
@@ -142,11 +142,11 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
     <!-- Serilog Logging -->
     <PackageVersion Include="Serilog" Version="4.4.0" />
-    <PackageVersion Include="Serilog.AspNetCore" Version="10.0.0" />
-    <PackageVersion Include="Serilog.Extensions.Hosting" Version="10.0.0" />
-    <PackageVersion Include="Serilog.Extensions.Logging" Version="10.0.0" />
+    <PackageVersion Include="Serilog.AspNetCore" Version="11.0.0" />
+    <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.0" />
+    <PackageVersion Include="Serilog.Extensions.Logging" Version="11.0.0" />
     <PackageVersion Include="Serilog.Extensions.Logging.File" Version="9.0.0-dev-02303" />
-    <PackageVersion Include="Serilog.Settings.Configuration" Version="10.0.1" />
+    <PackageVersion Include="Serilog.Settings.Configuration" Version="11.0.0" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
     <PackageVersion Include="Serilog.Sinks.File" Version="8.0.0-nblumhardt-02322" />
     <!-- Text Processing & Utilities -->
@@ -157,13 +157,13 @@
     <PackageVersion Include="Microsoft.AspNetCore.Http.Features" Version="6.0.0-preview.4.21253.5" />
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
     <PackageVersion Include="Microsoft.AspNetCore.ResponseCompression" Version="2.3.14" />
-    <PackageVersion Include="Microsoft.Playwright" Version="1.64.1" />
+    <PackageVersion Include="Microsoft.Playwright" Version="1.65.1" />
     <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.4.0" />
     <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="2.21.0" />
-    <PackageVersion Include="Selenium.WebDriver" Version="4.52.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.1.1" />
+    <PackageVersion Include="Selenium.WebDriver" Version="4.53.0" />
     <!-- Windows & Credential Management -->
-    <PackageVersion Include="Meziantou.Framework.Win32.CredentialManager" Version="3.0.11" />
+    <PackageVersion Include="Meziantou.Framework.Win32.CredentialManager" Version="3.0.13" />
     <PackageVersion Include="Microsoft.Win32.Registry" Version="5.0.0" />
     <!-- Azure DevOps -->
     <PackageVersion Include="Microsoft.TeamFoundationServer.Client" Version="20.271.20260413.1-ci" />
@@ -183,21 +183,21 @@
     <PackageVersion Include="xunit.v3" Version="4.0.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
-    <PackageVersion Include="coverlet.collector" Version="10.1.0" />
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <!-- PDF rendering. MIT, pure managed, no native assets: safe on linux-arm64. -->
-    <PackageVersion Include="Lxman.PdfLibrary" Version="2.6.7" />
+    <PackageVersion Include="Lxman.PdfLibrary" Version="2.6.8" />
     <!-- Raster backend for the vendored IRenderTarget. 4.151.2 is a floor, not a
          preference: SKPathBuilder does not exist in 3.x. NativeAssets.Linux.NoDependencies
          carries linux-arm64/native/libSkiaSharp.so without the fontconfig dependency,
          which suits a slim container on the ARM64 Sparks. -->
-    <PackageVersion Include="SkiaSharp" Version="4.156.1" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.156.1" />
+    <PackageVersion Include="SkiaSharp" Version="4.157.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.157.0" />
     <!-- Pinned forward: ShapeCrawler 0.80.0 pulls SkiaSharp.NativeAssets.Linux 4.150.1, which
          ships a libSkiaSharp.so that the 4.151.2 managed assembly refuses to load ("native
          library (150.0) is incompatible ... supported [151.0, 152.0)"). Both native packages
          deliver the same runtimes/linux-*/native/libSkiaSharp.so path, so the older one can win
          and break rendering. This fails only at runtime, only on Linux, so keep the versions
          aligned. -->
-    <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="4.156.1" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="4.157.0" />
   </ItemGroup>
 </Project>
