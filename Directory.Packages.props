@@ -7,11 +7,11 @@
     <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.2" />
     <PackageVersion Include="AWSSDK.CloudWatchLogs" Version="4.1.0.2" />
     <PackageVersion Include="AWSSDK.Core" Version="4.1.1.2" />
-    <PackageVersion Include="AWSSDK.ECR" Version="4.1.2" />
+    <PackageVersion Include="AWSSDK.ECR" Version="4.1.3" />
     <PackageVersion Include="AWSSDK.ECS" Version="4.1.1.1" />
     <PackageVersion Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.3" />
-    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.1" />
-    <PackageVersion Include="AWSSDK.S3" Version="4.1.2.1" />
+    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.2" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.1.3" />
     <PackageVersion Include="AWSSDK.SecurityToken" Version="4.1.1.1" />
     <!-- Azure SDKs - Aspire & Provisioning -->
     <PackageVersion Include="Aspire.Hosting.Azure.AppService" Version="17.0.0" />
@@ -130,10 +130,10 @@
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
     <!-- MSBuild (loaded at runtime via MSBuildLocator, not from NuGet) -->
-    <PackageVersion Include="Microsoft.Build" Version="18.11.0" />
-    <PackageVersion Include="Microsoft.Build.Framework" Version="18.11.0" />
-    <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.11.0" />
-    <PackageVersion Include="Microsoft.NET.StringTools" Version="18.11.0" />
+    <PackageVersion Include="Microsoft.Build" Version="18.12.2" />
+    <PackageVersion Include="Microsoft.Build.Framework" Version="18.12.2" />
+    <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.12.2" />
+    <PackageVersion Include="Microsoft.NET.StringTools" Version="18.12.2" />
     <!-- Roslyn & Code Analysis -->
     <PackageVersion Include="Microsoft.Build.Locator" Version="1.11.2" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
@@ -155,12 +155,12 @@
     <PackageVersion Include="FuzzySharp" Version="2.0.2" />
     <!-- Web & API -->
     <PackageVersion Include="Microsoft.AspNetCore.Http.Features" Version="6.0.0-preview.4.21253.5" />
-    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.ResponseCompression" Version="2.3.14" />
     <PackageVersion Include="Microsoft.Playwright" Version="1.65.1" />
     <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.4.0" />
     <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="3.3.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.4.0" />
     <PackageVersion Include="Selenium.WebDriver" Version="4.54.0" />
     <!-- Windows & Credential Management -->
     <PackageVersion Include="Meziantou.Framework.Win32.CredentialManager" Version="3.0.14" />
