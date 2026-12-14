@@ -6,7 +6,6 @@ using AzureServer.Core.Services.Monitor.Models;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Models;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AzureMcp.McpTools;

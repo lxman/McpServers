@@ -8,7 +8,6 @@ using Playwright.Core.Models;
 using Playwright.Core.Services;
 using Mcp.Common.Core;
 using PlaywrightServerMcp.Models;
-using PlaywrightServerMcp;
 
 namespace PlaywrightServerMcp.Tools;
 

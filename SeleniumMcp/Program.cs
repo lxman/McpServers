@@ -1,8 +1,5 @@
 using Mcp.Database.Core.MongoDB;
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
 using ModelContextProtocol.AspNetCore;
 using SeleniumChrome.Core.Models;
 using SeleniumChrome.Core.Services;

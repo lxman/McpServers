@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using CodeAssist.Core.Configuration;
 using CodeAssist.Core.Services;
-using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 using ModelContextProtocol.Server;
 

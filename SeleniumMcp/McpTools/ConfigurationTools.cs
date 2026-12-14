@@ -1,7 +1,6 @@
 using System.ComponentModel;
 using System.Text.Json;
 using Mcp.Common.Core;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using SeleniumChrome.Core.Models;
 using SeleniumChrome.Core.Services;

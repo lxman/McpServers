@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using Azure.Core;
 using AzureServer.Core.Authentication;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AzureMcp.McpTools;

@@ -3,7 +3,6 @@ using Edgar.Core.Models;
 using Edgar.Core.Services;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace EdgarMcp.McpTools;

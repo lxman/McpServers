@@ -2,7 +2,6 @@ using System.ComponentModel;
 using System.Text.Json;
 using Mcp.Common.Core;
 using DocumentServer.Core.Services.Core;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace DocumentMcp.McpTools;

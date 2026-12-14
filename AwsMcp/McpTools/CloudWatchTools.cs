@@ -8,7 +8,6 @@ using AwsServer.Core.Services.CloudWatch;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Models;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AwsMcp.McpTools;

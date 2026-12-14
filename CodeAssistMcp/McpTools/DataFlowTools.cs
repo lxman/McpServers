@@ -4,7 +4,6 @@ using Mcp.Common.Core;
 using CodeAssist.Core.Models;
 using CodeAssist.Core.Models.Graph;
 using CodeAssist.Core.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace CodeAssistMcp.McpTools;

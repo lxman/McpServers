@@ -1,7 +1,5 @@
 using Mcp.Hosting.Core;
 using Mcp.ResponseGuard.Services;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 using SshClient.Core.Services;

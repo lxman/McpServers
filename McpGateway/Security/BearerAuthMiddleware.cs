@@ -1,6 +1,5 @@
 using System.Text;
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Http;
 
 namespace McpGateway.Security;
 

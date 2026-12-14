@@ -1,9 +1,6 @@
 using System.ComponentModel;
-using System.Text.Json;
-using Mcp.Common.Core;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using SshClient.Core.Models;
 using SshClient.Core.Services;

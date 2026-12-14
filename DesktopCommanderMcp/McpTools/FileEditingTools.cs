@@ -7,7 +7,6 @@ using DesktopCommander.Core.Services.AdvancedFileEditing.Models;
 using Mcp.Common.Core;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using ResponseSizeCheck = Mcp.ResponseGuard.Models.ResponseSizeCheck;
 

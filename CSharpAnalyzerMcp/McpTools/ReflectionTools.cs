@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using CSharpAnalyzer.Core.Models.Reflection;
 using CSharpAnalyzer.Core.Services.Reflection;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace CSharpAnalyzerMcp.McpTools;

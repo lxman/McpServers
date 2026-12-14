@@ -1,4 +1,3 @@
-using McpGateway;
 using McpGateway.Configuration;
 using McpGateway.Security;
 using McpGateway.Supervision;

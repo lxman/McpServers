@@ -1,7 +1,5 @@
 using Mcp.Hosting.Core;
 using McpGateway.TestBackend;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
 using ModelContextProtocol.AspNetCore;
 
 WebApplicationBuilder builder = McpHttpHost.CreateBuilder(args, "test-backend");

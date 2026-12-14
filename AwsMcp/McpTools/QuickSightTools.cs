@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using Amazon.QuickSight.Model;
 using AwsServer.Core.Services.QuickSight;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AwsMcp.McpTools;

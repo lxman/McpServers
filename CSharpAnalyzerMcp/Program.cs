@@ -1,8 +1,6 @@
 using CSharpAnalyzerMcp.McpTools;
 using CSharpAnalyzer.Core.Services.Reflection;
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 

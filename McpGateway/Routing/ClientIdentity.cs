@@ -1,5 +1,4 @@
 using McpGateway.Configuration;
-using Microsoft.AspNetCore.Http;
 
 namespace McpGateway.Routing;
 

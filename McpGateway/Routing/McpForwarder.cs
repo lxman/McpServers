@@ -2,8 +2,6 @@ using System.Net;
 using McpGateway.Configuration;
 using McpGateway.Security;
 using McpGateway.Supervision;
-using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Logging;
 using Yarp.ReverseProxy.Forwarder;
 
 namespace McpGateway.Routing;

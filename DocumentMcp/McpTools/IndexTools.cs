@@ -4,7 +4,6 @@ using Mcp.Common.Core;
 using DocumentServer.Core.Models.Common;
 using DocumentServer.Core.Services.Lucene;
 using DocumentServer.Core.Services.Lucene.Models;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace DocumentMcp.McpTools;

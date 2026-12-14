@@ -5,7 +5,6 @@ using CodeAssist.Core.Caching;
 using CodeAssist.Core.Models;
 using CodeAssist.Core.Services;
 using CodeAssistMcp.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace CodeAssistMcp.McpTools;

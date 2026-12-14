@@ -2,7 +2,6 @@ using System.ComponentModel;
 using System.Text.Json;
 using Mcp.Common.Core;
 using Mcp.Database.Core.Sql;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using SqlServer.Core.Services;
 

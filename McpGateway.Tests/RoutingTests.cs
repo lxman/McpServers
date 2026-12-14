@@ -1,6 +1,5 @@
 using System.Net;
 using System.Net.Http.Json;
-using McpGateway;
 using McpGateway.Security;
 using McpGateway.Supervision;
 using Microsoft.AspNetCore.Builder;

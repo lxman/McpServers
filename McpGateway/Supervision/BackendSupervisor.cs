@@ -1,7 +1,6 @@
 using System.Collections.Concurrent;
 using McpGateway.Configuration;
 using Mcp.Hosting.Core;
-using Microsoft.Extensions.Logging;
 
 namespace McpGateway.Supervision;
 

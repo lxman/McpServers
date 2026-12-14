@@ -1,11 +1,9 @@
 using System.ComponentModel;
 using System.Text.Json;
-using Mcp.Common;
 using Mcp.Common.Core;
 using Mcp.ResponseGuard.Extensions;
 using Mcp.ResponseGuard.Models;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using SqlServer.Core.Models;
 using SqlServer.Core.Services.Interfaces;

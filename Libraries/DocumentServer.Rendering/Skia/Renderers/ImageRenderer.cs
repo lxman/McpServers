@@ -2,8 +2,6 @@ using System.Buffers;
 using System.Runtime.InteropServices;
 using Logging;
 using PdfLibrary.Content;
-using PdfLibrary.Core;
-using PdfLibrary.Core.Primitives;
 using PdfLibrary.Document;
 using PdfLibrary.Rendering;
 using DocumentServer.Rendering.Skia.Conversion;

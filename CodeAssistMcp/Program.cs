@@ -2,9 +2,6 @@ using CodeAssist.Core.Extensions;
 using CodeAssistMcp.McpTools;
 using CodeAssistMcp.Services;
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 

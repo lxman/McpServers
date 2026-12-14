@@ -4,7 +4,6 @@ using Mcp.Common.Core;
 using Amazon.ECR.Model;
 using AwsServer.Core.Services.ECR;
 using AwsServer.Core.Services.ECR.Models;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AwsMcp.McpTools;

@@ -1,6 +1,4 @@
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
 using Mcp.Database.Core.Redis;
 using ModelContextProtocol.AspNetCore;
 using RedisBrowser.Core.Services;

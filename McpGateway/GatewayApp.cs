@@ -4,14 +4,9 @@ using McpGateway.Routing;
 using McpGateway.Security;
 using McpGateway.Supervision;
 using McpGateway.Upgrade;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging;
 using Serilog;
 using Serilog.Extensions.Logging;
 using SerilogFileWriter;
-using Yarp.ReverseProxy.Forwarder;
 
 namespace McpGateway;
 

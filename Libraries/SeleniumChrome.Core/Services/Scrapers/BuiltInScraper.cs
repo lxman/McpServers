@@ -2,7 +2,6 @@ using System.Collections.ObjectModel;
 using Microsoft.Extensions.Logging;
 using OpenQA.Selenium;
 using SeleniumChrome.Core.Models;
-using SeleniumChrome.Core.Services;
 
 namespace SeleniumChrome.Core.Services.Scrapers;
 

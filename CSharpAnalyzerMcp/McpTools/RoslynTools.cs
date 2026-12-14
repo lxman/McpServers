@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using CSharpAnalyzer.Core.Models.Roslyn;
 using CSharpAnalyzer.Core.Services.Roslyn;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace CSharpAnalyzerMcp.McpTools;

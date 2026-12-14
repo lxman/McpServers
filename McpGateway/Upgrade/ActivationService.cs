@@ -1,7 +1,6 @@
 using System.Collections.Concurrent;
 using McpGateway.Configuration;
 using McpGateway.Supervision;
-using Microsoft.Extensions.Logging;
 
 namespace McpGateway.Upgrade;
 

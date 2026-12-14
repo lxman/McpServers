@@ -3,7 +3,6 @@ using System.Text.Json;
 using DesktopCommander.Core.Services;
 using Mcp.Common.Core;
 using Mcp.ResponseGuard.Services;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 using ResponseSizeCheck = Mcp.ResponseGuard.Models.ResponseSizeCheck;
 

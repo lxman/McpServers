@@ -1,9 +1,6 @@
 using McpGateway.Configuration;
 using McpGateway.Supervision;
 using McpGateway.Upgrade;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Routing;
 
 namespace McpGateway.Endpoints;
 

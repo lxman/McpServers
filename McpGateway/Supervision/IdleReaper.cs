@@ -1,7 +1,5 @@
 using McpGateway.Configuration;
 using McpGateway.Routing;
-using Microsoft.Extensions.Hosting;
-using Microsoft.Extensions.Logging;
 
 namespace McpGateway.Supervision;
 

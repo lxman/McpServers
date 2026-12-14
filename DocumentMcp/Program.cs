@@ -8,9 +8,6 @@ using DocumentServer.Rendering;
 using Mcp.ResponseGuard.Configuration;
 using Mcp.ResponseGuard.Services;
 using Mcp.Hosting.Core;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 

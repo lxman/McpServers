@@ -1,6 +1,5 @@
 using System.Diagnostics;
 using McpGateway.Routing;
-using McpGateway;
 using McpGateway.Configuration;
 using McpGateway.Security;
 using McpGateway.Supervision;

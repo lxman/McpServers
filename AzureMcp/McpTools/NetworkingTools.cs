@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using AzureServer.Core.Services.Networking.Interfaces;
 using AzureServer.Core.Services.Networking.Models;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AzureMcp.McpTools;

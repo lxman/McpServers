@@ -3,7 +3,6 @@ using System.Text.Json;
 using Mcp.Common.Core;
 using DocumentServer.Core.Models.Common;
 using DocumentServer.Core.Services.DocumentSearch;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace DocumentMcp.McpTools;

@@ -1,6 +1,5 @@
 using System.Runtime.InteropServices;
 using SkiaSharp;
-using PdfLibrary.Rendering;
 
 namespace DocumentServer.Rendering.Skia.State;
 

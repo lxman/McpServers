@@ -4,7 +4,6 @@ using Microsoft.Playwright;
 using ModelContextProtocol.Server;
 using Playwright.Core.Services;
 using Mcp.Common.Core;
-using PlaywrightServerMcp;
 
 namespace PlaywrightServerMcp.Tools;
 

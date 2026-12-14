@@ -5,7 +5,6 @@ using Amazon.S3;
 using Amazon.S3.Model;
 using AwsServer.Core.Services.S3;
 using AwsServer.Core.Services.S3.Models;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AwsMcp.McpTools;

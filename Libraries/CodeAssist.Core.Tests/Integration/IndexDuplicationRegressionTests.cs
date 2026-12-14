@@ -2,7 +2,6 @@ using System.Text;
 using CodeAssist.Core.Caching;
 using CodeAssist.Core.Chunking;
 using CodeAssist.Core.Configuration;
-using CodeAssist.Core.Models;
 using CodeAssist.Core.Services;
 using Microsoft.Extensions.Logging.Abstractions;
 using Microsoft.Extensions.Options;

@@ -3,9 +3,6 @@ using Edgar.Core.Services;
 using EdgarMcp.McpTools;
 using Mcp.Hosting.Core;
 using Mcp.ResponseGuard.Services;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.Configuration;
-using Microsoft.Extensions.DependencyInjection;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 

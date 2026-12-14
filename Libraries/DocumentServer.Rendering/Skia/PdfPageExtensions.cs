@@ -1,6 +1,5 @@
 using PdfLibrary.Document;
 using PdfLibrary.Structure;
-using PdfLibrary.Rendering;
 
 namespace DocumentServer.Rendering.Skia;
 

@@ -5,7 +5,6 @@ using Azure.ResourceManager;
 using Azure.ResourceManager.Resources;
 using AzureServer.Core.Authentication;
 using AzureServer.Core.Services.Core;
-using Microsoft.Extensions.Logging;
 using ModelContextProtocol.Server;
 
 namespace AzureMcp.McpTools;

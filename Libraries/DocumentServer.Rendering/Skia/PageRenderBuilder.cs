@@ -1,7 +1,6 @@
 using PdfLibrary.Document;
 using PdfLibrary.Structure;
 using SkiaSharp;
-using PdfLibrary.Rendering;
 
 namespace DocumentServer.Rendering.Skia;
 

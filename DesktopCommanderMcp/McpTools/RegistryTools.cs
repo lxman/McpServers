@@ -4,7 +4,6 @@ using System.Text.Json;
 using DesktopCommander.Core.Services;
 using RegistryTools;
 using Mcp.Common.Core;
-using Microsoft.Extensions.Logging;
 using Microsoft.Win32;
 using ModelContextProtocol.Server;
 
