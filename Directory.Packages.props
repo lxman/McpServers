@@ -4,17 +4,17 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- AWS SDKs -->
-    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.2.4" />
-    <PackageVersion Include="AWSSDK.CloudWatchLogs" Version="4.1.0.6" />
-    <PackageVersion Include="AWSSDK.Core" Version="4.1.3.1" />
-    <PackageVersion Include="AWSSDK.ECR" Version="4.1.3.4" />
-    <PackageVersion Include="AWSSDK.ECS" Version="4.1.1.5" />
-    <PackageVersion Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.7" />
-    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.3.3" />
-    <PackageVersion Include="AWSSDK.S3" Version="4.1.4.3" />
-    <PackageVersion Include="AWSSDK.SecurityToken" Version="4.1.3.3" />
+    <PackageVersion Include="AWSSDK.CloudWatch" Version="4.1.100.1" />
+    <PackageVersion Include="AWSSDK.CloudWatchLogs" Version="4.1.102.1" />
+    <PackageVersion Include="AWSSDK.Core" Version="4.1.100.2" />
+    <PackageVersion Include="AWSSDK.ECR" Version="4.1.100.1" />
+    <PackageVersion Include="AWSSDK.ECS" Version="4.1.101.1" />
+    <PackageVersion Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.100.1" />
+    <PackageVersion Include="AWSSDK.QuickSight" Version="4.1.100.1" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.1.100.2" />
+    <PackageVersion Include="AWSSDK.SecurityToken" Version="4.1.100.1" />
     <!-- Azure SDKs - Aspire & Provisioning -->
-    <PackageVersion Include="Aspire.Hosting.Azure.AppService" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Azure.AppService" Version="17.0.2" />
     <PackageVersion Include="Azure.Provisioning.AppService" Version="1.4.0-beta.2" />
     <PackageVersion Include="Azure.Provisioning.ApplicationInsights" Version="1.2.0-beta.1" />
     <PackageVersion Include="Azure.Provisioning.EventHubs" Version="1.1.0" />
@@ -56,7 +56,7 @@
     <PackageVersion Include="Azure.ResourceManager.Network" Version="1.18.0" />
     <PackageVersion Include="Azure.ResourceManager.OperationalInsights" Version="1.4.0" />
     <PackageVersion Include="Azure.ResourceManager.PolicyInsights" Version="1.3.0" />
-    <PackageVersion Include="Azure.ResourceManager.PostgreSql" Version="1.4.2" />
+    <PackageVersion Include="Azure.ResourceManager.PostgreSql" Version="1.5.0" />
     <PackageVersion Include="Azure.ResourceManager.PrivateDns" Version="1.2.3" />
     <PackageVersion Include="Azure.ResourceManager.SecurityInsights" Version="1.2.0-beta.2" />
     <PackageVersion Include="Azure.ResourceManager.ServiceBus" Version="1.2.0" />
@@ -83,7 +83,7 @@
     <PackageVersion Include="ClosedXML" Version="0.105.1" />
     <PackageVersion Include="DocumentFormat.OpenXml" Version="3.5.1" />
     <PackageVersion Include="MessagePack" Version="4.1.1" />
-    <PackageVersion Include="NPOI" Version="2.8.1" />
+    <PackageVersion Include="NPOI" Version="2.8.2" />
     <PackageVersion Include="OpenMcdf" Version="3.4.0" />
     <PackageVersion Include="PdfPig" Version="0.1.16" />
     <PackageVersion Include="ShapeCrawler" Version="0.82.0" />
@@ -96,13 +96,13 @@
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
     <PackageVersion Include="MongoDB.Analyzer" Version="2.0.0" />
-    <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
+    <PackageVersion Include="MongoDB.Driver" Version="3.14.2" />
     <PackageVersion Include="MySqlConnector" Version="3.0.0" />
     <PackageVersion Include="Npgsql" Version="11.0.0" />
-    <PackageVersion Include="StackExchange.Redis" Version="3.5.0" />
+    <PackageVersion Include="StackExchange.Redis" Version="3.6.0" />
     <!-- Email & Communication -->
-    <PackageVersion Include="MailKit" Version="5.1.0" />
-    <PackageVersion Include="MimeKit" Version="5.1.0" />
+    <PackageVersion Include="MailKit" Version="5.1.1" />
+    <PackageVersion Include="MimeKit" Version="5.1.1" />
     <!-- HTTP & Networking -->
     <PackageVersion Include="DnsClient" Version="1.8.0" />
     <!-- Image Processing -->
@@ -114,7 +114,7 @@
     <PackageVersion Include="Lucene.Net.Analysis.Common" Version="4.8.0-beta00017" />
     <PackageVersion Include="Lucene.Net.QueryParser" Version="4.8.0-beta00017" />
     <!-- MCP Protocol -->
-    <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
+    <PackageVersion Include="ModelContextProtocol" Version="2.5.0" />
     <!-- Microsoft Extensions -->
     <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
@@ -136,10 +136,10 @@
     <PackageVersion Include="Microsoft.NET.StringTools" Version="18.13.1" />
     <!-- Roslyn & Code Analysis -->
     <PackageVersion Include="Microsoft.Build.Locator" Version="1.11.2" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.Metrics" Version="5.6.0" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.13.0" />
     <!-- Serilog Logging -->
     <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="Serilog.AspNetCore" Version="11.0.1" />
@@ -157,10 +157,10 @@
     <PackageVersion Include="Microsoft.AspNetCore.Http.Features" Version="6.0.0-preview.4.21253.5" />
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
     <PackageVersion Include="Microsoft.AspNetCore.ResponseCompression" Version="2.3.15" />
-    <PackageVersion Include="Microsoft.Playwright" Version="1.66.0" />
-    <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
+    <PackageVersion Include="Microsoft.Playwright" Version="1.66.1" />
+    <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.5.0" />
     <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
-    <PackageVersion Include="Scalar.AspNetCore" Version="3.5.0" />
+    <PackageVersion Include="Scalar.AspNetCore" Version="3.6.0" />
     <PackageVersion Include="Selenium.WebDriver" Version="4.55.0" />
     <!-- Windows & Credential Management -->
     <PackageVersion Include="Meziantou.Framework.Win32.CredentialManager" Version="3.0.14" />
@@ -178,7 +178,7 @@
     <PackageVersion Include="System.Text.Json" Version="10.0.2" />
     <PackageVersion Include="System.Threading.Tasks.Extensions" Version="4.6.3" />
     <PackageVersion Include="Microsoft.SemanticKernel.Connectors.Qdrant" Version="1.74.0-preview" />
-    <PackageVersion Include="OllamaSharp" Version="5.5.2" />
+    <PackageVersion Include="OllamaSharp" Version="5.5.6" />
     <PackageVersion Include="TreeSitter.DotNet" Version="1.3.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
